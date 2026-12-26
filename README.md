@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · MERN & NestJS**
 
-Building scalable SaaS and business web applications
+Building scalable SaaS and practical web applications
 
 <p>
   <a href="https://jayesh-badgujar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -19,15 +19,14 @@ Building scalable SaaS and business web applications
 
 ## About Me
 
-I am a full-stack developer based in Maharashtra, India. I build web applications that solve practical business problems, with a focus on clean architecture, accurate data and an interface that is easy to use.
+I am a full-stack developer based in Maharashtra, India. I build web applications that solve practical problems, with a focus on clean architecture, accurate data and an interface that is easy to use.
 
 ```ts
 const jayesh = {
   role: "Full-Stack Developer",
   location: "Maharashtra, India",
   stack: ["React", "TypeScript", "Tailwind CSS", "NestJS", "Node.js", "MongoDB"],
-  focus: ["Production SaaS Apps", "REST API Architecture", "Clean UI/UX"],
-  currentlyBuilding: "HerdLedger (Goat Farm Management SaaS)",
+  focus: ["Production Web Apps", "REST API Architecture", "Clean UI/UX"],
 };
 ```
 
@@ -37,40 +36,29 @@ const jayesh = {
 
 | Area | Capabilities |
 | :--- | :--- |
-| **Frontend** | Responsive SaaS dashboards, interactive visualizations, smooth user experience |
+| **Frontend** | Responsive web apps, interactive editors, smooth user experience |
 | **Backend** | Modular REST APIs with clear separation of concerns |
 | **Security** | JWT authentication and role-based access control (RBAC) |
-| **Data** | MongoDB aggregations and exact financial calculations |
+| **Data** | MongoDB aggregations and exact calculations |
 
 ---
 
-## Featured Project
+## Public Projects
 
-### HerdLedger: Goat Farm Management SaaS
+### Featured
 
-A farm operations and accounting platform built for real-world livestock businesses. It brings expenses, feed stock, herd health and family lineage into one system.
+| Project | Stack | Links |
+| :--- | :--- | :--- |
+| **Passport Photo Studio** — Browser-based passport photo sheet creator (4×6 & A4, 300 DPI PDF export, crop/zoom/rotate, 100% on-device) | TypeScript · React · Tailwind · jsPDF | [Live Demo](https://passport-photo-creator-lemon.vercel.app) · [Source](https://github.com/jayeshbadgujar-20/Passport-Photo-Creator) |
+| **PDF Toolkit** — Web application for working with PDF files | TypeScript | [Live Demo](https://pdf-toolkit-eta-eight.vercel.app) · [Source](https://github.com/jayeshbadgujar-20/PDF-Toolkit) |
 
-<!-- Add your live demo link here, then remove these comment markers:
-**[Live Demo](YOUR_DEMO_URL)**
--->
+### More Public Repos
 
-<!-- Add 2–3 screenshots or a GIF here, then remove these comment markers:
-<p align="center">
-  <img src="YOUR_SCREENSHOT_URL" width="90%" alt="HerdLedger dashboard" />
-</p>
--->
-
-| Module | Highlights |
-| :--- | :--- |
-| **Financial engine** | Integer-paise arithmetic with equal, weight-based, custom-amount and percentage expense allocation |
-| **Feed inventory** | Weighted-average costing, with purchases kept separate from consumption |
-| **Lineage explorer** | 6 family tree views with recursive bloodline highlighting |
-| **Herd health** | Breeding and kidding tracking, inbreeding alerts and vaccination reminders |
-| **Access and reporting** | Role-based staff management, audit logs and Excel/PDF exports |
-
-**Why it matters:** storing money as whole paise avoids floating-point rounding errors, so farm accounts stay exact.
-
-**Source code:** [Frontend](https://github.com/jayeshbadgujar-20/Goat-farm-Frontend) · [Backend](https://github.com/jayeshbadgujar-20/Goat-farm-Backend)
+| Project | Stack | Links |
+| :--- | :--- | :--- |
+| **To-Do App** | JavaScript | [Live Demo](https://to-do-app-liard-sigma-84.vercel.app/) · [Source](https://github.com/jayeshbadgujar-20/To-Do-App) |
+| **Calculator** | CSS · HTML · JS | [Live Demo](https://jayeshbadgujar-20.github.io/Calculator.github.io/) · [Source](https://github.com/jayeshbadgujar-20/Calculator.github.io) |
+| **React Assignment** | JavaScript | [Live Demo](https://new-react-assignment-phi.vercel.app) · [Source](https://github.com/jayeshbadgujar-20/new-react-assignment) |
 
 ---
 
@@ -102,7 +90,7 @@ A farm operations and accounting platform built for real-world livestock busines
 
 ## Engineering Principles
 
-- **Accuracy first:** financial data should be exact and traceable.
+- **Accuracy first:** data and calculations should be exact and traceable.
 - **Modular design:** each part of the system has one clear responsibility.
 - **Secure access:** users see and do only what their role allows.
 - **User-centred UI:** screens should be simple, responsive and clear.
